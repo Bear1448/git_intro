@@ -1,1 +1,8 @@
-Jacob PerryNumber: 48
+
+Jacob Perry
+perryj4@oregonstate.edu
+Color: Blue
+﻿Jacob Perry
+Band: Metallica
+
+
